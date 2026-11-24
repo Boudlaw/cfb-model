@@ -2156,3 +2156,6 @@ captured_at,capture_season,capture_week,source,id,season,seasonType,week,startDa
 2026-11-23T18:36:04+00:00,2026,13,lines,401860926,2026,regular,13,2026-11-28T23:00:00.000Z,36,Colorado State,Pac-12,fbs,,68,Boise State,Pac-12,fbs,,Bovada,21.5,Boise State -21.5,21.5,77,77,900,-1600
 2026-11-23T18:36:04+00:00,2026,13,lines,401864548,2026,regular,13,2026-11-29T02:00:00.000Z,2439,UNLV,Mountain West,fbs,,2440,Nevada,Mountain West,fbs,,Bovada,-5.5,UNLV -5.5,-4.5,43.5,43.5,-200,170
 2026-11-23T18:36:04+00:00,2026,13,lines,401864548,2026,regular,13,2026-11-29T02:00:00.000Z,2439,UNLV,Mountain West,fbs,,2440,Nevada,Mountain West,fbs,,DraftKings,-5.5,UNLV -5.5,-4.5,43.5,45.5,-225,185
+2026-11-24T21:37:02+00:00,2026,14,lines,401869535,2026,regular,14,2026-12-05T00:00:00.000Z,2335,Liberty,Conference USA,fbs,,55,Jacksonville State,Conference USA,fbs,,,,,,,,,
+2026-11-24T21:37:02+00:00,2026,14,lines,401869542,2026,regular,14,2026-12-05T01:00:00.000Z,68,Boise State,Pac-12,fbs,,21,San Diego State,Pac-12,fbs,,DraftKings,-15.5,Boise State -15.5,-15.5,57.5,57.5,-750,525
+2026-11-24T21:37:02+00:00,2026,14,lines,401858318,2026,regular,14,2026-12-05T17:00:00.000Z,2390,Miami,ACC,fbs,,154,Wake Forest,ACC,fbs,,DraftKings,-2.5,Miami -2.5,-3,57.5,56.5,-142,120

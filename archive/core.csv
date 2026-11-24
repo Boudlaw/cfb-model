@@ -2621,3 +2621,141 @@ captured_at,capture_season,capture_week,source,year,throughSeasonType,throughWee
 2026-11-23T18:36:05+00:00,2026,13,core,2026,regular,12,Northern Illinois,Mountain West,-22.9,-4.28,18.62,548,572,core-v1
 2026-11-23T18:36:05+00:00,2026,13,core,2026,regular,12,Sacramento State,Mid-American,-25.43,-22.47,2.96,506,561,core-v1
 2026-11-23T18:36:05+00:00,2026,13,core,2026,regular,12,UTEP,Mountain West,-29.9,-15.25,14.65,438,561,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Notre Dame,FBS Independents,34.84,17.87,-16.97,612,523,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Georgia,SEC,31.28,16.43,-14.85,519,470,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Wake Forest,ACC,27.09,14.46,-12.63,523,471,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Alabama,SEC,26.9,13.62,-13.27,571,604,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,LSU,SEC,25.47,8.55,-16.93,654,526,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Utah,Big 12,24.67,14.01,-10.66,594,552,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Indiana,Big Ten,23.62,7.13,-16.49,567,603,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Tennessee,SEC,21.73,2.53,-19.21,666,588,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,UCLA,Big Ten,21.04,1.05,-19.99,684,637,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Miami,ACC,19.87,16.5,-3.37,623,519,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Ohio State,Big Ten,19.7,13.26,-6.44,668,617,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Texas Tech,Big 12,18.18,3.98,-14.2,646,678,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Louisville,ACC,17.74,11.74,-6,606,661,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Liberty,Conference USA,17.32,9.84,-7.48,559,463,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Nebraska,Big Ten,17.15,6.15,-11,672,527,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Oregon,Big Ten,16.23,-0.09,-16.33,646,634,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Oklahoma,SEC,14.91,-0.73,-15.64,667,588,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Oklahoma State,Big 12,14.59,11.5,-3.08,681,634,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Louisiana Tech,Sun Belt,14.4,2.68,-11.72,569,566,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Boise State,Pac-12,13.71,16.67,2.96,663,587,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Missouri,SEC,13.37,4.99,-8.38,578,630,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Arizona,Big 12,13.17,7.76,-5.41,638,625,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Iowa,Big Ten,12.94,1.43,-11.51,579,540,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,BYU,Big 12,12.79,4.91,-7.88,604,619,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,New Mexico,Mountain West,12.37,-1.52,-13.9,572,502,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Ole Miss,SEC,11.84,13.52,1.68,610,585,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Texas,SEC,11.73,-1.1,-12.84,667,655,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Northwestern,Big Ten,11.65,12.86,1.21,614,584,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Baylor,Big 12,11.36,1.94,-9.41,695,698,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Wisconsin,Big Ten,10.67,-3.2,-13.87,526,594,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Georgia Southern,Sun Belt,10.15,4.43,-5.72,635,571,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Tulsa,American Athletic,9.31,1.01,-8.3,605,669,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Michigan,Big Ten,9.26,-3.27,-12.53,637,651,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Memphis,American Athletic,9.08,11.41,2.33,663,641,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Duke,ACC,8.39,2.45,-5.94,608,587,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Florida,SEC,8.37,4.68,-3.68,611,595,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Washington,Big Ten,8.32,3.13,-5.19,605,626,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Houston,Big 12,8.04,12.6,4.55,700,628,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Texas State,Pac-12,7.96,12.96,5,677,618,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Kentucky,SEC,7.84,4.68,-3.16,622,621,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,James Madison,Sun Belt,7.36,6.05,-1.31,657,651,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,USC,Big Ten,6.61,12.92,6.31,701,618,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Auburn,SEC,6.53,3.51,-3.02,635,675,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Toledo,Mid-American,6.22,-2.04,-8.26,654,621,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,North Texas,American Athletic,5.63,10.66,5.04,656,596,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,TCU,Big 12,5.54,-7.79,-13.34,652,643,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Kansas,Big 12,5.45,1.01,-4.44,664,617,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Oregon State,Pac-12,5.4,8.49,3.09,638,601,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,North Dakota State,Mountain West,5.16,-4.04,-9.2,605,561,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,South Carolina,SEC,4.52,5.32,0.8,610,622,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Air Force,Mountain West,3.99,4.68,0.69,673,495,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Penn State,Big Ten,3.94,0.3,-3.64,645,582,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,SMU,ACC,3.8,5.69,1.89,623,584,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Louisiana,Sun Belt,3.61,-0.5,-4.11,606,632,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Fresno State,Pac-12,3.12,3.55,0.43,615,691,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Navy,American Athletic,3.07,5.7,2.63,565,559,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Mississippi State,SEC,3.03,3.17,0.14,558,606,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,North Carolina,ACC,2.5,3.7,1.21,611,686,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,UAB,American Athletic,2.24,-7.12,-9.36,634,617,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,UTSA,American Athletic,2.03,0.99,-1.04,661,660,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Vanderbilt,SEC,2.02,-3.88,-5.91,588,629,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,UCF,Big 12,1.58,-2.83,-4.41,603,664,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Arizona State,Big 12,1.2,-2.44,-3.64,631,629,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Miami (OH),Mid-American,0.58,1.68,1.1,584,625,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,UConn,FBS Independents,0.53,8.2,7.67,614,644,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Michigan State,Big Ten,0.26,-2.24,-2.5,648,658,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,San Diego State,Pac-12,-0.32,-3.74,-3.43,591,675,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Colorado,Big 12,-0.48,-4.58,-4.1,621,664,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Maryland,Big Ten,-0.83,-3.58,-2.75,567,644,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,East Carolina,American Athletic,-1.21,-9.17,-7.96,663,627,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Pittsburgh,ACC,-1.35,-11.15,-9.81,612,582,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Utah State,Pac-12,-1.52,-8.94,-7.42,580,659,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Illinois,Big Ten,-1.7,6.68,8.38,617,637,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Georgia State,Sun Belt,-1.76,5.15,6.91,616,597,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Clemson,ACC,-2.1,-10.82,-8.72,648,641,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Arkansas,SEC,-2.31,0.27,2.58,556,546,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Ohio,Mid-American,-2.51,1.88,4.39,553,591,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Iowa State,Big 12,-2.75,1.89,4.64,611,599,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Minnesota,Big Ten,-3.03,-5.24,-2.2,568,569,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Florida State,ACC,-3.57,1.82,5.39,629,656,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Kansas State,Big 12,-3.87,-1.06,2.81,608,585,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Virginia,ACC,-3.88,-1.01,2.86,573,556,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Virginia Tech,ACC,-3.96,-0.58,3.38,652,603,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Delaware,Conference USA,-3.99,4.78,8.77,601,625,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,South Florida,American Athletic,-4.08,-6.96,-2.88,597,639,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,NC State,ACC,-4.09,2.66,6.75,622,628,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Syracuse,ACC,-4.14,-2.13,2.01,767,621,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Cincinnati,Big 12,-4.2,6.66,10.86,615,627,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Wyoming,Mountain West,-4.66,0.38,5.04,559,663,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Jacksonville State,Conference USA,-4.72,-0.19,4.54,565,611,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Western Michigan,Mid-American,-4.97,-3.55,1.42,582,595,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Nevada,Mountain West,-5.2,-7.78,-2.58,564,581,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Texas A&M,SEC,-5.24,-7.67,-2.43,601,547,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Tulane,American Athletic,-5.98,-4.13,1.85,614,747,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Boston College,ACC,-6.19,-4.01,2.19,564,629,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,UNLV,Mountain West,-6.52,-3.69,2.84,688,709,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Coastal Carolina,Sun Belt,-7.48,-4.11,3.37,633,664,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Army,American Athletic,-7.62,9.31,16.93,543,513,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Stanford,ACC,-8.01,2.06,10.06,528,576,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Georgia Tech,ACC,-8.36,1.53,9.89,572,668,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Florida Atlantic,American Athletic,-8.4,2.04,10.44,694,577,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Middle Tennessee,Conference USA,-8.72,0.55,9.26,627,620,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Kennesaw State,Conference USA,-9.34,-7.13,2.21,588,676,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,San José State,Mountain West,-9.51,-11.16,-1.65,643,757,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,App State,Sun Belt,-9.74,-6.17,3.57,648,696,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,South Alabama,Sun Belt,-10.23,5.78,16,662,613,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Buffalo,Mid-American,-10.25,-4.71,5.54,581,572,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Florida International,Conference USA,-10.3,-9.09,1.2,642,586,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Massachusetts,Mid-American,-10.5,-7.64,2.86,507,517,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Purdue,Big Ten,-11.25,5.8,17.06,574,587,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Old Dominion,Sun Belt,-11.82,-18.06,-6.24,573,631,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Central Michigan,Mid-American,-12.07,-3.41,8.66,523,486,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Rutgers,Big Ten,-12.38,-2.26,10.12,557,594,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Rice,American Athletic,-12.44,-5.43,7,581,631,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Temple,American Athletic,-12.67,0.37,13.04,532,693,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Western Kentucky,Conference USA,-12.74,-9.59,3.16,633,528,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,West Virginia,Big 12,-12.79,2.4,15.19,730,690,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Washington State,Pac-12,-13.68,-14.11,-0.43,592,598,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Arkansas State,Sun Belt,-13.81,-2.14,11.66,601,596,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Troy,Sun Belt,-15.19,-12.75,2.44,638,608,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Bowling Green,Mid-American,-15.24,-8.83,6.4,505,544,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Hawai'i,Mountain West,-15.79,-10.93,4.86,755,640,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Ball State,Mid-American,-15.83,-2.01,13.82,565,593,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Southern Miss,Sun Belt,-16.83,-8.18,8.65,585,683,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Marshall,Sun Belt,-17.04,-7.76,9.28,639,630,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,New Mexico State,Conference USA,-17.32,-11.48,5.84,594,645,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Charlotte,American Athletic,-17.54,-11.22,6.32,515,631,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Eastern Michigan,Mid-American,-19.61,-9.79,9.82,580,597,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,UL Monroe,Sun Belt,-20.7,-12.74,7.96,589,617,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,California,ACC,-20.75,-12.63,8.12,633,598,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Akron,Mid-American,-21.45,-8.53,12.92,549,583,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Kent State,Mid-American,-21.74,-16.02,5.72,533,555,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Sam Houston,Conference USA,-21.8,-16.82,4.98,568,616,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Colorado State,Pac-12,-21.8,10.47,32.27,559,551,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Missouri State,Conference USA,-22.9,-11.34,11.56,594,668,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Northern Illinois,Mountain West,-22.9,-4.28,18.62,548,572,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,Sacramento State,Mid-American,-25.43,-22.47,2.96,506,561,core-v1
+2026-11-24T21:37:05+00:00,2026,14,core,2026,regular,12,UTEP,Mountain West,-29.9,-15.25,14.65,438,561,core-v1
