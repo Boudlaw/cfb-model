@@ -256,6 +256,13 @@ def cap_lines(season: int, week: int) -> list[dict]:
     Capturing early in the week is the whole point.
     """
     data, raw = cfbd_get("/lines", {"year": season, "week": week, "seasonType": "regular"})
+    if not data:
+        # Regular season is exhausted (after Army-Navy). Every bowl and playoff
+        # game lives under seasonType=postseason, where CFBD restarts its week
+        # numbering, so the week filter is dropped deliberately and the whole
+        # postseason slate is pulled in one call. The CSVs append on every
+        # capture, so each weekly run re-snapshots the bowl lines as they move.
+        data, raw = cfbd_get("/lines", {"year": season, "seasonType": "postseason"})
     write_raw("lines", season, week, raw, "json")
     rows: list[dict] = []
     captured = stamp()
@@ -271,6 +278,9 @@ def cap_lines(season: int, week: int) -> list[dict]:
 def cap_games(season: int, week: int) -> list[dict]:
     """Schedule and results, for scoring predictions after the fact."""
     data, raw = cfbd_get("/games", {"year": season, "week": week, "seasonType": "regular"})
+    if not data:
+        # Same postseason fallback as cap_lines above.
+        data, raw = cfbd_get("/games", {"year": season, "seasonType": "postseason"})
     write_raw("games", season, week, raw, "json")
     return _tag(data if isinstance(data, list) else [], season, week, "games")
 
