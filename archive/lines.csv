@@ -2160,3 +2160,5 @@ captured_at,capture_season,capture_week,source,id,season,seasonType,week,startDa
 2026-11-24T21:37:02+00:00,2026,14,lines,401869542,2026,regular,14,2026-12-05T01:00:00.000Z,68,Boise State,Pac-12,fbs,,21,San Diego State,Pac-12,fbs,,DraftKings,-15.5,Boise State -15.5,-15.5,57.5,57.5,-750,525
 2026-11-24T21:37:02+00:00,2026,14,lines,401858318,2026,regular,14,2026-12-05T17:00:00.000Z,2390,Miami,ACC,fbs,,154,Wake Forest,ACC,fbs,,DraftKings,-2.5,Miami -2.5,-3,57.5,56.5,-142,120
 2026-12-02T09:35:57+00:00,2026,15,lines,401862844,2026,regular,15,2026-12-12T20:00:00.000Z,349,Army,American Athletic,fbs,,2426,Navy,American Athletic,fbs,,DraftKings,-1.5,Army -1.5,2.5,40.5,37.5,-115,-105
+2026-12-09T15:29:43+00:00,2026,15,lines,401862844,2026,regular,15,2026-12-12T20:00:00.000Z,349,Army,American Athletic,fbs,,2426,Navy,American Athletic,fbs,,Bovada,2.5,Navy -2.5,-1,37,38,-115,-105
+2026-12-09T15:29:43+00:00,2026,15,lines,401862844,2026,regular,15,2026-12-12T20:00:00.000Z,349,Army,American Athletic,fbs,,2426,Navy,American Athletic,fbs,,DraftKings,2.5,Navy -2.5,2.5,37.5,37.5,114,-135
